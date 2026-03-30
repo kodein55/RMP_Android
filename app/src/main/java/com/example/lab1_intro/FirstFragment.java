@@ -1,3 +1,6 @@
+// Get views from layout
+// Set click listeners for buttons
+
 package com.example.lab1_intro;
 
 import android.os.Bundle;
